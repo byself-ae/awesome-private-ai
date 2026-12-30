@@ -113,6 +113,7 @@ We haven't tested these offline yet. If you have, tell us how they did.
 - [Supertonic](https://github.com/supertone-inc/supertonic) - Fast on-device voices from Supertone in 31 languages, Arabic included. The repository was archived in 2026, so expect no new versions.
 - [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) - A small model with natural English voices.
 - [Piper](https://github.com/rhasspy/piper) - Fast offline voices in many languages; runs even on a Raspberry Pi.
+- [Lector](https://lector.page) - Android e-book reader that turns EPUB, PDF and FB2 files into audiobooks on the phone using local Supertonic and Piper voices, with offline `.M4B` export and zero accounts or cloud uploads. Free daily voice allowance and unlimited system TTS; optional paid PRO, closed source.
 
 ## Privacy tools
 
