@@ -43,6 +43,7 @@ The engines that load a model and answer. Most apps further down use one of thes
 - [Open WebUI](https://github.com/open-webui/open-webui) - A self-hosted web interface for Ollama and others; good for a team on one server.
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - Desktop and server app for chatting with your documents.
 - [PrivateGPT](https://github.com/zylon-ai/private-gpt) - Ask questions about your documents without anything leaving your machine.
+- [next-vibe](https://github.com/techfreaque/next-vibe) - A self-hosted chat app and framework that keeps chats in your own database and can use a model server you run, such as Ollama, vLLM or LM Studio.
 - [Inhabyt](https://github.com/munch2u-a11y/Inhabyt) - Voice and text agent for the Linux desktop that runs on your own computer and learns routines you teach it. It acts with your permissions (files, commands, email), so read its docs first. New project.
 - [byself](https://byself.ae) - Desktop and phone app with up to three offline AIs on your own computer, which your phone or your team can use too, next to 16 online AIs with zero-retention marked on every answer. (Ours.)
 
