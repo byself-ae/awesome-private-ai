@@ -80,6 +80,7 @@ Tip: pin a model to a specific version (commit) when you depend on it, and check
 - [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) - Open-source app to download and chat with GGUF models on Android and iPhone.
 - [MLC LLM](https://github.com/mlc-ai/mlc-llm) - Engine for running models on phones and in the browser, for developers.
 - [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) - Google's engine for running models on phones and other small devices, for developers. It is what runs under AI Edge Gallery.
+- [Voxwand](https://voxwand.com) - iPhone and Android app that makes unclear English words in your own recording clearer. The audio is processed on the phone; the app goes online to download and update its voice tools, for the purchase, prices and news, when you send us a message, for usage statistics only if you agree, and for backup to your own iCloud or Google Drive if you turn it on. No account. Free tier, paid once, closed source.
 
 Phones fit small models (about 1B to 4B) well. For anything bigger, use your own computer from your phone.
 
