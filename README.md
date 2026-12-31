@@ -44,6 +44,7 @@ The engines that load a model and answer. Most apps further down use one of thes
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - Desktop and server app for chatting with your documents.
 - [PrivateGPT](https://github.com/zylon-ai/private-gpt) - Ask questions about your documents without anything leaving your machine.
 - [Inhabyt](https://github.com/munch2u-a11y/Inhabyt) - Voice and text agent for the Linux desktop that runs on your own computer and learns routines you teach it. It acts with your permissions (files, commands, email), so read its docs first. New project.
+- [Manor AI](https://github.com/manor-os/manor-ai) - Self-hosted AI workspace for businesses where teams let AI agents work on their own documents, tasks and tools, with a person approving the key steps.
 - [byself](https://byself.ae) - Desktop and phone app with up to three offline AIs on your own computer, which your phone or your team can use too, next to 16 online AIs with zero-retention marked on every answer. (Ours.)
 
 ## Which models fit your memory
