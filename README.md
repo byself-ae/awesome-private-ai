@@ -80,6 +80,7 @@ Tip: pin a model to a specific version (commit) when you depend on it, and check
 - [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) - Open-source app to download and chat with GGUF models on Android and iPhone.
 - [MLC LLM](https://github.com/mlc-ai/mlc-llm) - Engine for running models on phones and in the browser, for developers.
 - [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) - Google's engine for running models on phones and other small devices, for developers. It is what runs under AI Edge Gallery.
+- [iphone-llm-benchmarks](https://github.com/UniLM-io/iphone-llm-benchmarks) - Measured size and speed of 15 small models running offline on an iPhone 15 Pro Max, as an open table.
 
 Phones fit small models (about 1B to 4B) well. For anything bigger, use your own computer from your phone.
 
