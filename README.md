@@ -51,6 +51,7 @@ The engines that load a model and answer. Most apps further down use one of thes
 The question everyone asks first. These are open models in common 4-bit builds, with a quarter of the memory (at least 8 GB) kept free for your system and apps. Run [local-llm-fit](https://github.com/byself-ae/local-llm-fit) to check your own computer and see rough speeds.
 
 - [llmfit](https://github.com/AlexsJones/llmfit) - The most complete tool for this: detects your hardware, scores hundreds of models and can benchmark them.
+- [RunOnMine](https://runonmine.com/) - Free web page to compare what different graphics cards and Macs can run before you buy or download. Nothing to install. Its memory figures are estimates, not measurements.
 
 | Memory | Biggest that fit | Notes |
 |---|---|---|
@@ -80,6 +81,7 @@ Tip: pin a model to a specific version (commit) when you depend on it, and check
 - [PocketPal AI](https://github.com/a-ghorbani/pocketpal-ai) - Open-source app to download and chat with GGUF models on Android and iPhone.
 - [MLC LLM](https://github.com/mlc-ai/mlc-llm) - Engine for running models on phones and in the browser, for developers.
 - [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) - Google's engine for running models on phones and other small devices, for developers. It is what runs under AI Edge Gallery.
+- [iphone-llm-benchmarks](https://github.com/UniLM-io/iphone-llm-benchmarks) - Measured size and speed of 15 small models running offline on an iPhone 15 Pro Max, as an open table. One phone and small tests, by the team of an iPhone app.
 
 Phones fit small models (about 1B to 4B) well. For anything bigger, use your own computer from your phone.
 
@@ -109,6 +111,7 @@ We haven't tested these offline yet. If you have, tell us how they did.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - OpenAI's Whisper running locally, on almost any computer.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - A faster Whisper for Python.
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - Free, open-source app for dictation, meeting transcription with speaker labels, notes and an AI assistant. Everything can run on your own computer with no account; cloud models are optional, so pick the local ones in settings. Mac, Windows and Linux, MIT.
+- [Voltip](https://github.com/sma-abyar/voltip) - Dictation app that types into any text field, with recognition on your own computer by default. Comes with a Persian and English model and can load others, such as Arabic. Leave its cloud services and AI polish off to stay offline. Windows, Linux and Apple Silicon Macs, AGPL.
 - [HearYou Voice](https://gethearyou.com) - Dictation app for Windows that types what you say into any app, in English and Hebrew. Recognition runs on the PC; it goes online only to download its models, check the licence and look for updates. Paid after a free trial, closed source.
 
 ## Voice: text to speech
@@ -116,6 +119,7 @@ We haven't tested these offline yet. If you have, tell us how they did.
 - [Supertonic](https://github.com/supertone-inc/supertonic) - Fast on-device voices from Supertone in 31 languages, Arabic included. The repository was archived in 2026, so expect no new versions.
 - [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) - A small model with natural English voices.
 - [Piper](https://github.com/rhasspy/piper) - Fast offline voices in many languages; runs even on a Raspberry Pi.
+- [Lector](https://lector.page) - Android e-book reader that reads EPUB, PDF and other files aloud on the phone, offline once its voices are downloaded. No account. Free for 15 minutes a day, then paid; closed source.
 
 ## Privacy tools
 
