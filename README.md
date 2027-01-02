@@ -27,6 +27,8 @@ The engines that load a model and answer. Most apps further down use one of thes
 - [Ollama](https://ollama.com) - The easiest way to start: one command downloads and runs a model.
 - [LM Studio](https://lmstudio.ai) - A desktop app to find, download and chat with models. Good first stop for non-developers.
 - [MLX LM](https://github.com/ml-explore/mlx-lm) - Apple's own framework for running models on Apple Silicon.
+- [oMLX](https://github.com/jundot/omlx) - Local AI server for Apple Silicon Macs, managed from the menu bar. Keeps long conversations on the SSD so they do not have to be read again, and other apps can connect to it. M1 or newer, macOS 15 or newer, Apache 2.0.
+- [Splash](https://github.com/incoai/splash) - Fast engine for Apple Silicon that supports a short list of models, mostly Qwen. Smaller versions run on a 24 GB Mac. Needs an M3 or newer and macOS 26.4 or newer, Apache 2.0.
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - A single-file llama.cpp build with its own interface.
 - [LocalAI](https://github.com/mudler/LocalAI) - A local server that answers like the OpenAI API, so existing apps can point at your own machine.
 - [vLLM](https://github.com/vllm-project/vllm) - For serving many users from a server with graphics cards.
