@@ -115,6 +115,7 @@ We haven't tested these offline yet. If you have, tell us how they did.
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - Free, open-source app for dictation, meeting transcription with speaker labels, notes and an AI assistant. Everything can run on your own computer with no account; cloud models are optional, so pick the local ones in settings. Mac, Windows and Linux, MIT.
 - [Voltip](https://github.com/sma-abyar/voltip) - Dictation app that types into any text field, with recognition on your own computer by default. Comes with a Persian and English model and can load others, such as Arabic. Leave its cloud services and AI polish off to stay offline. Windows, Linux and Apple Silicon Macs, AGPL.
 - [HearYou Voice](https://gethearyou.com) - Dictation app for Windows that types what you say into any app, in English and Hebrew. Recognition runs on the PC; it goes online only to download its models, check the licence and look for updates. Paid after a free trial, closed source.
+- [Mochi](https://github.com/hatif03/mochi) - Offline push-to-talk dictation for Windows, macOS and Linux; speech never leaves the device, and optional AI cleanup can use a local Ollama model.
 
 ## Voice: text to speech
 
